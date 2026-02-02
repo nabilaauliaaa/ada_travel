@@ -1,0 +1,14 @@
+# Node
+node_modules/
+
+# Laravel
+/vendor
+.env
+.env.*
+
+# Build
+/frontend/dist
+
+# OS
+.DS_Store
+Thumbs.db
